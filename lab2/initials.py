@@ -1,0 +1,68 @@
+# Karlee Wasson   9-11-25
+# COM S 1270 1
+# Lab Week 2 - Drawing my initials with the 'turtle' module
+
+from turtle import Turtle
+
+t = Turtle()
+
+t.screen.bgcolor("black")
+
+t.speed(3)
+t.pensize(8)
+t.begin_fill()
+t.pencolor('blue')
+t.fillcolor('light blue')
+
+t.forward(50)
+t.left(90)
+t.forward(50)
+t.right(120)
+t.forward(80)
+t.left(90)
+t.forward(50)
+t.left(90)
+t.forward(80)
+t.right(90)
+t.forward(80)
+t.left(90)
+t.forward(50)
+t.left(90)
+t.forward(55)
+t.right(150)
+t.forward(50)
+t.left(90)
+t.forward(50)
+t.left(90)
+t.forward(190)
+
+t.teleport(0, -60)
+t.pencolor('red')
+t.forward(200)
+t.left(90)
+t.forward(50)
+t.left(50)
+t.forward(60)
+t.right(100)
+t.forward(60)
+t.left(50)
+t.forward(50)
+t.left(90)
+t.forward(200)
+t.left(90)
+t.forward(50)
+t.left(90)
+t.forward(100)
+t.right(150)
+t.forward(60)
+t.left(120)
+t.forward(60)
+t.right(150)
+t.forward(100)
+t.left(90)
+t.forward(65)
+
+t.end_fill()
+
+t.screen.mainloop()
+t.screen.exitonclick()
